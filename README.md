@@ -1,104 +1,69 @@
-# Ariel Tolome ✦
-<p align="center">
-  <a href="https://arieltolome.com">Website</a> ✦
-  <a href="https://github.com/ArielleTolome">GitHub</a> ✦
-  <a href="https://linkedin.com/in/arieltolome">LinkedIn</a> ✦
-  <a href="https://x.com/ArielleTolome">@ArielleTolome</a>
-</p>
+# Ariel Tolome
 
-The future is not given — it is made.
+New York. I run [PigeonFi](https://pigeonfi.com). We buy Meta and NewsBreak traffic and send it to affiliate offers. The public repos are the tools around that work: video editors, n8n nodes, tracking helpers. The buying stack, creative pipeline, and call tracking stay private.
 
-Every tool we build, every pipeline we architect, and every autonomous loop we deploy is an act of engineering intention. We choose systems where technology amplifies human leverage, where pipelines run fast, deterministic, and transparent, and where generative capabilities are harnessed into durable workflows rather than ephemeral toys.
+[arieltolome.com](https://www.arieltolome.com) · [LinkedIn](https://www.linkedin.com/in/arieltolome/) · [Instagram](https://www.instagram.com/arielletolome)
 
-From production-grade video rendering engines and automated media pipelines to autonomous coding agents and custom workflow nodes, the focus is simple: eliminate friction, master the primitives, and ship tools that empower creation.
+## Recent
 
-> *Build the engines, master the craft, and own the runtime.*
+[everytown-oci](https://github.com/ArielleTolome/everytown-oci) is a capacity coach for Everytown's Community Safety Fund, built for AWS Breaking Barriers 2026. You answer yes or no and get a 12-week plan. Scoring is deterministic. Claude runs on Amazon Bedrock. [Live app](https://d2mi2h3eu8y69s.cloudfront.net) (`demo` / `demo`).
 
----
+[new-york-real-estate-exam-app](https://github.com/ArielleTolome/new-york-real-estate-exam-app) is offline practice for the New York salesperson license exam. Custom quizzes, a Kaplan/Aceable question bank, score tracking. [nyrealestate.pfsend.com](https://nyrealestate.pfsend.com)
 
-## Featured Projects
+[tabpfn-options-lab](https://github.com/ArielleTolome/tabpfn-options-lab) runs TabPFN-3.5 locally on chronological options data. Same candidates as a frequency baseline and a tuned XGBoost. Only outcomes already resolved get into the fit. [Paper](https://github.com/ArielleTolome/tabpfn-options-lab/blob/main/research/RESEARCH_PAPER.md).
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/ArielleTolome/overlay-text-video-editor">Overlay Text Video Editor</a></h3>
-      <p>Automated TikTok-style vertical video caption overlay generator using HyperFrames, FFmpeg, and Puppeteer with batch rendering, date/time organization, and ZIP deliverables.</p>
-      <p>
-        <a href="https://github.com/ArielleTolome/overlay-text-video-editor"><img src="https://img.shields.io/badge/Code-0B0714?style=flat-square&logo=github&logoColor=A78BFA" alt="Overlay Text Video Editor source code" /></a>
-      </p>
-      <p><code>TypeScript</code> <code>FFmpeg</code> <code>Puppeteer</code> <code>HyperFrames</code></p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/ArielleTolome/n8n-nodes-ffmpeg">n8n-nodes-ffmpeg</a></h3>
-      <p>Community node for n8n delivering automated video and audio editing, transformation, transcoding, and media processing directly inside workflow automation graphs.</p>
-      <p>
-        <a href="https://github.com/ArielleTolome/n8n-nodes-ffmpeg"><img src="https://img.shields.io/badge/Code-0B0714?style=flat-square&logo=github&logoColor=A78BFA" alt="n8n-nodes-ffmpeg source code" /></a>
-      </p>
-      <p><code>TypeScript</code> <code>n8n</code> <code>FFmpeg</code> <code>Automation</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/ArielleTolome/n8n-nodes-kie">n8n-nodes-kie</a></h3>
-      <p>Multi-model AI media generator node for n8n orchestrating Flux, Sora 2, Kling 3.0, Veo3, Runway Gen4, Wan, Hailuo, ElevenLabs, and Suno inside unified workflows.</p>
-      <p>
-        <a href="https://github.com/ArielleTolome/n8n-nodes-kie"><img src="https://img.shields.io/badge/Code-0B0714?style=flat-square&logo=github&logoColor=A78BFA" alt="n8n-nodes-kie source code" /></a>
-      </p>
-      <p><code>TypeScript</code> <code>n8n</code> <code>GenAI</code> <code>Video</code></p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/ArielleTolome/n8n-nodes-useapi">n8n-nodes-useapi</a></h3>
-      <p>Full-featured n8n community nodes for useapi.net covering Midjourney, Kling, Runway, PixVerse, MiniMax, Dreamina, and GoogleFlow integrations.</p>
-      <p>
-        <a href="https://github.com/ArielleTolome/n8n-nodes-useapi"><img src="https://img.shields.io/badge/Code-0B0714?style=flat-square&logo=github&logoColor=A78BFA" alt="n8n-nodes-useapi source code" /></a>
-      </p>
-      <p><code>TypeScript</code> <code>AI-Media</code> <code>n8n</code> <code>Pipelines</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/ArielleTolome/first-light-bird-film">First Light</a></h3>
-      <p>An original one-minute, eight-shot 3D animated bird film with custom original score, complete production source files, and an interactive watch page.</p>
-      <p>
-        <a href="https://github.com/ArielleTolome/first-light-bird-film"><img src="https://img.shields.io/badge/Code-0B0714?style=flat-square&logo=github&logoColor=A78BFA" alt="First Light source code" /></a>
-      </p>
-      <p><code>3D Animation</code> <code>Film</code> <code>Creative Tech</code> <code>Sound</code></p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/ArielleTolome/openclaw-skill-stitch">openclaw-skill-stitch</a></h3>
-      <p>Agent skill bridging autonomous coding harnesses with Google Stitch MCP for prompt-driven UI/UX design generation, design tokens, and rapid interface iteration.</p>
-      <p>
-        <a href="https://github.com/ArielleTolome/openclaw-skill-stitch"><img src="https://img.shields.io/badge/Code-0B0714?style=flat-square&logo=github&logoColor=A78BFA" alt="openclaw-skill-stitch source code" /></a>
-      </p>
-      <p><code>AI Agents</code> <code>MCP</code> <code>UI/UX</code> <code>Stitch</code></p>
-    </td>
-  </tr>
-</table>
+[retreaver-mcp-skills](https://github.com/ArielleTolome/retreaver-mcp-skills) is a CLI and agent skill set for Retreaver's MCP server. It covers all 51 tools.
 
----
+## n8n and ComfyUI
 
-## GitHub Stats
+[n8n-nodes-kie](https://github.com/ArielleTolome/n8n-nodes-kie) is the Kie.ai pack. Flux, Sora 2, Kling, Veo, Runway, Wan, Hailuo, Suno, ElevenLabs, one credential. Published as [`n8n-nodes-kie-pro`](https://www.npmjs.com/package/n8n-nodes-kie-pro).
 
-<!-- <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ArielleTolome&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D0718&title_color=A78BFA&text_color=EDE9FE&icon_color=8B5CF6&border_color=6D28D9" alt="ArielleTolome GitHub stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArielleTolome&layout=compact&langs_count=8&bg_color=0D0718&title_color=A78BFA&text_color=EDE9FE&border_color=6D28D9" alt="ArielleTolome top languages" />
-</div> -->
+[n8n-nodes-useapi](https://github.com/ArielleTolome/n8n-nodes-useapi) covers useapi.net: Midjourney, Kling, Runway, PixVerse, MiniMax, Dreamina, Google Flow / Veo. [`n8n-nodes-useapi-net`](https://www.npmjs.com/package/n8n-nodes-useapi-net)
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=ArielleTolome&background=0D0718&border=6D28D9&stroke=6D28D9&ring=A78BFA&fire=8B5CF6&currStreakNum=EDE9FE&sideNums=EDE9FE&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=C4B5FD" alt="ArielleTolome GitHub streak" />
-</div>
+[n8n-nodes-ffmpeg](https://github.com/ArielleTolome/n8n-nodes-ffmpeg) puts FFmpeg in the n8n graph. Four nodes, 80+ operations. [`n8n-nodes-ffmpeg-studio`](https://www.npmjs.com/package/n8n-nodes-ffmpeg-studio)
 
----
+[comfyui-useapi-net](https://github.com/ArielleTolome/comfyui-useapi-net) is the ComfyUI node for the same useapi.net models.
 
-## Connect with me
+[n8n-node-preview](https://github.com/ArielleTolome/n8n-node-preview) draws image and video previews on the n8n canvas. [n8n-nodes-preview](https://github.com/ArielleTolome/n8n-nodes-preview) is the community-node version.
 
-<p align="center">
-  <a href="https://x.com/ArielleTolome"><img src="https://img.shields.io/badge/X-0B0714?style=for-the-badge&logo=x&logoColor=A78BFA" alt="X" /></a>
-  <a href="https://arieltolome.com"><img src="https://img.shields.io/badge/arieltolome.com-7C3AED?style=for-the-badge&logo=safari&logoColor=white" alt="Ariel Tolome website" /></a>
-  <a href="https://linkedin.com/in/arieltolome"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/ArielleTolome"><img src="https://img.shields.io/badge/GitHub-0B0714?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+## Video
 
-<p align="center">
-  <img src="assets/quote-banner.svg" alt="We build the engines that turn vision into reality — automating the mechanical, mastering the generative, and crafting tools that expand human capability rather than quietly replacing it. — Ariel Tolome" width="100%" />
-</p>
+[overlay-text-video-editor](https://github.com/ArielleTolome/overlay-text-video-editor) burns TikTok-style captions onto vertical video with HyperFrames, FFmpeg, and Puppeteer, then zips the batch.
+
+[social-media-video-editor](https://github.com/ArielleTolome/social-media-video-editor) cuts silence and filler words, normalizes the frame, and adds caption styles, punch-zooms, and b-roll. Bun, FFmpeg, HyperFrames.
+
+[first-light-bird-film](https://github.com/ArielleTolome/first-light-bird-film) is a one-minute, eight-shot 3D bird film. Music and source are in the repo. [Watch it](https://first-light-bird-film.vercel.app).
+
+## Pages
+
+[ugc-creative-library](https://github.com/ArielleTolome/ugc-creative-library) holds 460+ UGC concepts across 9 generators and 4 insurance verticals. [Catalog](https://ugc-catalog-site.vercel.app)
+
+[motion-renamer](https://github.com/ArielleTolome/motion-renamer) renames dropped ad files to Motion's convention with Gemini.
+
+[snap-url-helper](https://github.com/ArielleTolome/snap-url-helper) is a Chrome extension that fills Snapchat Ads Manager URL parameters in one click.
+
+[pigeonfi-media-buying](https://github.com/ArielleTolome/pigeonfi-media-buying) is the testing, kill, and scale notes as a page. [Read it](https://media-buying-cheatsheet.vercel.app)
+
+## Other
+
+[astro.arieltolome.com](https://astro.arieltolome.com). Source: [astro-arieltolome](https://github.com/ArielleTolome/astro-arieltolome).
+
+[ai-news-summarizer](https://github.com/ArielleTolome/ai-news-summarizer) is a Dagger pipeline that turns a feed into a digest. The letters are in [ai-news-digest](https://github.com/ArielleTolome/ai-news-digest).
+
+[neo4j-context-engine](https://github.com/ArielleTolome/neo4j-context-engine) replaces OpenClaw's local SQLite context store with Neo4j and Qdrant.
+
+[openclaw-skill-stitch](https://github.com/ArielleTolome/openclaw-skill-stitch) is an OpenClaw skill that calls Google Stitch to generate UI.
+
+[weatherman](https://github.com/ArielleTolome/weatherman) sorts an X timeline by topic and posts the digest to Discord.
+
+[stellar-conquest](https://github.com/ArielleTolome/stellar-conquest) is a 2D galaxy game in React and PixiJS.
+
+[evetrade](https://github.com/ArielleTolome/evetrade) is my fork of the EVE Online market UI.
+
+## Upstream
+
+Orca shipped a Hermes model-picker fix from a commit I wrote on Nov 21. Hermes only lists models inside a session, so the picker was empty. The commit landed in [stablyai/orca#46752](https://github.com/stablyai/orca/pull/46752). Notes: [#46435](https://github.com/stablyai/orca/pull/46435).
+
+Still open: [openbot#8111](https://github.com/nightly-labs/openbot/pull/8111), a configurable provider idle timeout, and [mem0#4231](https://github.com/mem0ai/mem0/pull/4231), which normalizes snake_case config keys in the TypeScript client.
+
+In December 2025 I added PWA and offline support to [mindpal-companion](https://github.com/mike-anh-pham/mindpal-companion).
