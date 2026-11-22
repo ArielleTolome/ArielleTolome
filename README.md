@@ -1,6 +1,6 @@
 # Ariel Tolome
 
-New York. I run [PigeonFi](https://pigeonfi.com). We buy Meta and NewsBreak traffic and send it to affiliate offers. The public repos are the tools around that work: video editors, n8n nodes, tracking helpers. The buying stack, creative pipeline, and call tracking stay private.
+Columbia University student in New York. I also run [PigeonFi](https://pigeonfi.com), where we buy Meta and NewsBreak traffic and send it to affiliate offers. The public repos are the tools around that work—video editors, n8n nodes, tracking helpers—plus hackathon builds and side projects. The buying stack, creative pipeline, and call tracking stay private.
 
 [arieltolome.com](https://www.arieltolome.com) · [LinkedIn](https://www.linkedin.com/in/arieltolome/) · [Instagram](https://www.instagram.com/arielletolome)
 
