@@ -4,6 +4,22 @@ Columbia University student in New York. I also run [PigeonFi](https://pigeonfi.
 
 [arieltolome.com](https://www.arieltolome.com) · [LinkedIn](https://www.linkedin.com/in/arieltolome/) · [Instagram](https://www.instagram.com/arielletolome)
 
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=ArielleTolome&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent&rank_icon=github" alt="Ariel Tolome GitHub Stats" height="165" />
+  <img src="https://streak-stats.demolab.com?user=ArielleTolome&hide_border=true&theme=transparent" alt="Ariel Tolome GitHub Streak" height="165" />
+</p>
+
+## Featured
+
+| Project | Stack | What it does |
+| --- | --- | --- |
+| [overlay-text-video-editor](https://github.com/ArielleTolome/overlay-text-video-editor) | TypeScript | Automated TikTok-style vertical caption renderer (HyperFrames, FFmpeg, Puppeteer) |
+| [n8n-nodes-kie](https://github.com/ArielleTolome/n8n-nodes-kie) | TypeScript | Kie.ai n8n node pack (`n8n-nodes-kie-pro` on npm) |
+| [n8n-nodes-ffmpeg](https://github.com/ArielleTolome/n8n-nodes-ffmpeg) | TypeScript | FFmpeg in n8n — 4 nodes, 80+ operations (`n8n-nodes-ffmpeg-studio`) |
+| [comfyui-useapi-net](https://github.com/ArielleTolome/comfyui-useapi-net) | Python | ComfyUI custom node for useapi.net image & video models |
+| [everytown-oci](https://github.com/ArielleTolome/everytown-oci) | Python | AWS Breaking Barriers 2026 capacity coach (deterministic scoring + Claude on Bedrock) |
+| [n8n-nodes-useapi](https://github.com/ArielleTolome/n8n-nodes-useapi) | TypeScript | useapi.net n8n node pack (`n8n-nodes-useapi-net` on npm) |
+
 ## Recent
 
 [everytown-oci](https://github.com/ArielleTolome/everytown-oci) is a capacity coach for Everytown's Community Safety Fund, built for AWS Breaking Barriers 2026. You answer yes or no and get a 12-week plan. Scoring is deterministic. Claude runs on Amazon Bedrock. [Live app](https://d2mi2h3eu8y69s.cloudfront.net) (`demo` / `demo`).
